@@ -6,7 +6,7 @@ Welcome to the jonarmtdh.github.io wiki!
 
 **[page 1 link here](https://null)**
 
-[[Selection Card|selection-card]]
+[Selection Card Usage](https://github.com/jonarmtdh/jonarmtdh.github.io/wiki/Selection-Card-Usage)
 
 page 3 link here
 
